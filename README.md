@@ -1,29 +1,35 @@
-<h1 align="center">Hi, I'm Naveen 👋</h1>
-<p align="center"><em>I build AI agents and the tests that tell me when to trust them.</em></p>
+<h1>Naveen Kumar N</h1>
 
-## 👨‍💻 About me
+<p><strong>AI &amp; ML undergraduate at BMS College of Engineering · Bengaluru</strong></p>
 
-I'm an AI engineer in Bengaluru. I spend most of my time on the backend of agent systems, especially how they choose a tool, recover from a failed run, and hand a decision back to a person.
+<p>I built a support agent that can hand a ticket to a person, trained a small Transformer from scratch to route complaints, and used synthetic blood-cell images to improve sickle-cell recognition. I’m interested in using agentic AI for chip design.</p>
 
-- **Chip design** · I’m exploring how an agent can read a timing or power report and choose the next experiment to improve power, performance, or area (PPA).
-- **Agent evaluation** · I’m interested in a simple question about coding agents. Can an agent fix an old issue when it gets the original bug report and never sees the accepted patch?
-- **Applied ML** · I like training compact models and measuring where they fail. Customer complaints turned out to be a good test bed for both routing accuracy and reply quality.
+<h2>Selected projects</h2>
 
-## 🛠️ Tech stack
+<table>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-">AI Service Desk</a></h3><p>A support agent that knows when to hand over a ticket.</p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Navin-665/Sickle_cell_image_generation_and_classification">SickleCell-DSGAN</a></h3><p>Training a classifier with just 40 real sickle-cell images in the minority class.</p></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-"><img src="https://raw.githubusercontent.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-/main/working_images/output%20for%20question%20when%20it%20dont%20know%20escalets%20to%20human%20.png" alt="A customer asks why an order was cancelled. The agent flags the ticket as urgent and hands it to a human." width="100%"></a></td>
+<td valign="top"><a href="https://github.com/Navin-665/Sickle_cell_image_generation_and_classification"><img src="https://raw.githubusercontent.com/Navin-665/Sickle_cell_image_generation_and_classification/main/working_images/sickle%20cells%20image%20generation%20output%20.png" alt="The Streamlit interface displaying four synthetic blood-cell microscopy images." width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top"><p>I connected policy search across <strong>130+ documents</strong> to order lookups and human escalation. Each ticket has a trace showing which tools ran and where the handoff happened.</p><p><code>LangGraph</code> <code>FastAPI</code> <code>Qdrant</code></p></td>
+<td valign="top"><p>I used a conditional GAN to balance the training set. In this experiment, the classifier’s sickle-cell recall rose from <strong>45% to 80%</strong> after adding synthetic images.</p><p><code>PyTorch</code> <code>ResNet18</code> <code>Streamlit</code></p></td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-244C45?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-007C73?style=flat-square&logo=fastapi&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-AB1746?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-146C43?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-155CA8?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-374C9B?style=flat-square&logo=githubactions&logoColor=white)
+<h3><a href="https://github.com/Navin-665/sentriformer">SentriFormer</a> &amp; <a href="https://github.com/Navin-665/SentriMail-MPW1">SentriMail</a></h3>
+<p>I trained an <strong>11.65M-parameter Transformer</strong> from scratch to route complaints and draft replies. It correctly routed <strong>73.7%</strong> of held-out complaints across 33 categories, compared with 27.2% for the most-common-category baseline. SentriMail gives reviewers a place to check the replies.</p>
 
-## 🚀 Featured projects
+<h3><a href="https://github.com/Navin-665/ReliantRAG_AI_Reliability_and_Hallucination_Correction_Framework">ReliantRAG</a></h3>
+<p>I built a workflow that splits an answer into factual claims, retrieves evidence for each one, and tries to correct unsupported claims. The experiment notebook includes failed runs as well as the verification steps.</p>
 
-| Project | What it does | A closer look |
-| --- | --- | --- |
-| [AI Service Desk](https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-) | Routes e-commerce tickets through a LangGraph workflow that looks up policy and calls support tools. | Follow a ticket trace to see why the agent retried an answer or escalated it to a person. |
-| [SentriFormer + SentriMail](https://github.com/Navin-665/sentriformer) | A compact Transformer trained from scratch routes complaints and drafts replies for human review. | Reached **73.7% routing accuracy** across 33 classes on a held-out test set. Always predicting the most common class scored 27.2%. |
-| [ReliantRAG](https://github.com/Navin-665/ReliantRAG_AI_Reliability_and_Hallucination_Correction_Framework) | Breaks an LLM answer into factual claims, retrieves evidence, and attempts corrections. | The experiment notebook includes failed runs alongside the verification workflow. |
-| [SickleCell-DSGAN](https://github.com/Navin-665/Sickle_cell_image_generation_and_classification) | Generates synthetic blood-cell images to balance a small training set for a ResNet18 classifier. | In the project experiment, sickle-cell recall rose from **45% to 80%** after augmentation. |
+<h2>Background</h2>
+<ul>
+<li><strong>Amazon ML Summer School</strong> · Selected participant, 2026.</li>
+<li><strong>Cybersecurity intern, IISc through CySecK</strong> · Set up Linux services and wrote Python scripts for log analysis, 2024.</li>
+<li><strong>Education</strong> · B.E. in AI &amp; ML, expected 2027 (8.98/10). Previously completed a diploma in Computer Science Engineering at I.R. Polytechnic (9.68/10).</li>
+</ul>
