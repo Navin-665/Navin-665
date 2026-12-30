@@ -1,35 +1,31 @@
-<h1>Naveen Kumar N</h1>
+<h1 align="center">Hi, I’m Naveen 👋</h1>
+<p align="center"><em>I build AI agents and train models for language and medical imaging.</em></p>
 
-<p><strong>AI &amp; ML undergraduate at BMS College of Engineering · Bengaluru</strong></p>
+<h2>About me</h2>
+<ul>
+<li>I’m an <strong>AI &amp; ML undergraduate at BMS College of Engineering</strong> in Bengaluru, graduating in 2027.</li>
+<li>I’m interested in using <strong>agentic AI for chip design</strong>.</li>
+<li>I was selected for <strong>Amazon ML Summer School 2026</strong>. During my cybersecurity internship at IISc through CySecK, I wrote Python scripts to analyze Linux logs.</li>
+</ul>
 
-<p>I built a support agent that can hand a ticket to a person, trained a small Transformer from scratch to route complaints, and used synthetic blood-cell images to improve sickle-cell recognition. I’m interested in using agentic AI for chip design.</p>
+<h2>Tech stack</h2>
+<p><img alt="Python" src="https://img.shields.io/badge/Python-326997?style=for-the-badge"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AC3829?style=for-the-badge"> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-27634F?style=for-the-badge"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007C70?style=for-the-badge"> <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-A3284B?style=for-the-badge"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-B33845?style=for-the-badge"> <img alt="Git" src="https://img.shields.io/badge/Git-A34327?style=for-the-badge"></p>
 
-<h2>Selected projects</h2>
+<h2>Featured projects</h2>
+<h3><a href="https://github.com/Navin-665/sentriformer">SentriFormer</a> · A Transformer I trained from scratch</h3>
+<p>I trained an <strong>11.65M-parameter encoder–decoder Transformer</strong> to route customer complaints, identify sentiment, predict satisfaction, and draft replies for review in <a href="https://github.com/Navin-665/SentriMail-MPW1">SentriMail</a>.</p>
+<p>On the sealed test set, the T4d checkpoint correctly routed <strong>73.7% of 123,229 complaints</strong> across 33 categories. Always choosing the most common category scored 27.2%. The same model classified sentiment correctly on <strong>88.1% of 20,453 examples</strong>.</p>
+<p align="center"><a href="https://github.com/Navin-665/sentriformer/blob/main/docs/figures/training_and_metrics/08_final_test_metrics_ci.png"><img src="https://raw.githubusercontent.com/Navin-665/sentriformer/main/docs/figures/training_and_metrics/08_final_test_metrics_ci.png" width="260" alt="SentriFormer sealed-test results with 95% confidence intervals for routing, sentiment, and customer satisfaction."></a></p>
 
 <table>
-<tr>
-<td width="50%" valign="top"><h3><a href="https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-">AI Service Desk</a></h3><p>A support agent that knows when to hand over a ticket.</p></td>
-<td width="50%" valign="top"><h3><a href="https://github.com/Navin-665/Sickle_cell_image_generation_and_classification">SickleCell-DSGAN</a></h3><p>Training a classifier with just 40 real sickle-cell images in the minority class.</p></td>
-</tr>
-<tr>
-<td valign="top"><a href="https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-"><img src="https://raw.githubusercontent.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-/main/working_images/output%20for%20question%20when%20it%20dont%20know%20escalets%20to%20human%20.png" alt="A customer asks why an order was cancelled. The agent flags the ticket as urgent and hands it to a human." width="100%"></a></td>
-<td valign="top"><a href="https://github.com/Navin-665/Sickle_cell_image_generation_and_classification"><img src="https://raw.githubusercontent.com/Navin-665/Sickle_cell_image_generation_and_classification/main/working_images/sickle%20cells%20image%20generation%20output%20.png" alt="The Streamlit interface displaying four synthetic blood-cell microscopy images." width="100%"></a></td>
-</tr>
-<tr>
-<td valign="top"><p>I connected policy search across <strong>130+ documents</strong> to order lookups and human escalation. Each ticket has a trace showing which tools ran and where the handoff happened.</p><p><code>LangGraph</code> <code>FastAPI</code> <code>Qdrant</code></p></td>
-<td valign="top"><p>I used a conditional GAN to balance the training set. In this experiment, the classifier’s sickle-cell recall rose from <strong>45% to 80%</strong> after adding synthetic images.</p><p><code>PyTorch</code> <code>ResNet18</code> <code>Streamlit</code></p></td>
-</tr>
+<tr><th>Project</th><th>What I built</th><th>Highlight</th></tr>
+<tr><td><a href="https://github.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-">AI Service Desk</a></td><td>A support agent that looks up orders, retrieves policies, and hands uncertain cases to a person.</td><td><strong>130+ policy documents</strong> and a tool trace for each ticket.</td></tr>
+<tr><td><a href="https://github.com/Navin-665/Sickle_cell_image_generation_and_classification">SickleCell-DSGAN</a></td><td>A conditional GAN that generates blood-cell images to train a classifier on a small dataset.</td><td>Sickle-cell recall rose from <strong>45% to 80%</strong> in the augmentation experiment.</td></tr>
+<tr><td><a href="https://github.com/Navin-665/ReliantRAG_AI_Reliability_and_Hallucination_Correction_Framework">ReliantRAG</a></td><td>A workflow that breaks an answer into claims and retrieves evidence for each one.</td><td>The public notebook shows correction attempts and failed runs.</td></tr>
 </table>
 
-<h3><a href="https://github.com/Navin-665/sentriformer">SentriFormer</a> &amp; <a href="https://github.com/Navin-665/SentriMail-MPW1">SentriMail</a></h3>
-<p>I trained an <strong>11.65M-parameter Transformer</strong> from scratch to route complaints and draft replies. It correctly routed <strong>73.7%</strong> of held-out complaints across 33 categories, compared with 27.2% for the most-common-category baseline. SentriMail gives reviewers a place to check the replies.</p>
-
-<h3><a href="https://github.com/Navin-665/ReliantRAG_AI_Reliability_and_Hallucination_Correction_Framework">ReliantRAG</a></h3>
-<p>I built a workflow that splits an answer into factual claims, retrieves evidence for each one, and tries to correct unsupported claims. The experiment notebook includes failed runs as well as the verification steps.</p>
-
-<h2>Background</h2>
-<ul>
-<li><strong>Amazon ML Summer School</strong> · Selected participant, 2026.</li>
-<li><strong>Cybersecurity intern, IISc through CySecK</strong> · Set up Linux services and wrote Python scripts for log analysis, 2024.</li>
-<li><strong>Education</strong> · B.E. in AI &amp; ML, expected 2027 (8.98/10). Previously completed a diploma in Computer Science Engineering at I.R. Polytechnic (9.68/10).</li>
-</ul>
+<h2>Inside the projects</h2>
+<table>
+<tr><th>AI Service Desk · An order inquiry handed to a person</th><th>SickleCell-DSGAN · Synthetic blood-cell images</th></tr>
+<tr><td width="50%"><a href="https://raw.githubusercontent.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-/main/working_images/output%20for%20question%20when%20it%20dont%20know%20escalets%20to%20human%20.png"><img src="https://raw.githubusercontent.com/Navin-665/-AI-Service-Desk-Multi-Agent-Customer-Support-Automation-/main/working_images/output%20for%20question%20when%20it%20dont%20know%20escalets%20to%20human%20.png" alt="A customer asks why an order was cancelled. The agent flags the ticket as urgent and hands it to a human." width="180"></a></td><td width="50%"><a href="https://raw.githubusercontent.com/Navin-665/Sickle_cell_image_generation_and_classification/main/working_images/sickle%20cells%20image%20generation%20output%20.png"><img src="https://raw.githubusercontent.com/Navin-665/Sickle_cell_image_generation_and_classification/main/working_images/sickle%20cells%20image%20generation%20output%20.png" alt="The Streamlit interface displaying four synthetic blood-cell microscopy images." width="180"></a></td></tr>
+</table>
